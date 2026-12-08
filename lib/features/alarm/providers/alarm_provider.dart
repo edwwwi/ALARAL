@@ -14,7 +14,7 @@ class AlarmNotifier extends AsyncNotifier<List<AlarmModel>> {
     final repo = await ref.read(alarmRepositoryProvider.future);
     return await repo.getAllAlarms();
   }
-//try1 toggle
+//
   Future<void> toggleAlarm(AlarmModel alarm, bool isEnabled) async {
     state = const AsyncValue.loading();
     state = await AsyncValue.guard(() async {
