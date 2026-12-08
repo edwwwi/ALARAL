@@ -23,7 +23,7 @@ class AlarmNotifier extends AsyncNotifier<List<AlarmModel>> {
       return _fetchAlarms();
     });
   }
-//try2 delete alaram
+
   Future<void> deleteAlarm(int id) async {
     state = const AsyncValue.loading();
     state = await AsyncValue.guard(() async {
